@@ -7,12 +7,13 @@ class MyDocument extends Document {
     const cssVars = generateCssVariables();
 
     return (
-      <Html lang="en" className="theme-compiled">
+      <Html lang="en" className="theme-compiled dark">
         <Head>
           <style>{`:root{${cssVars}}`}</style>
+          <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         </Head>
         <body
-          className={`antialiased text-lg bg-white dark:bg-gray-900 dark:text-white leading-base`}
+          className={`antialiased text-lg bg-gray-900 text-white leading-base`}
         >
           <Main />
           <NextScript />
